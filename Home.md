@@ -1,0 +1,3 @@
+Welcome to the code wiki!
+
+Co-creative universe is a social architecture for society. It consists of a basis set up for how the process of money creation can work and how people can share their proposals for funds to each other on the basis of a gift society. A society where people and organizations can share their ideas for creating a more beautiful world and apply for the funds that are necessary to manifest those ideas. 
